@@ -1,1 +1,1 @@
-# 3.-DEL-RAZISKUJ-ODPRTO-KODNI-SVET
+# 3. del naloge pri predmetu RPS, raziskuj odprtokodni svet.
